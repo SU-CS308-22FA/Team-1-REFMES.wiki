@@ -1,0 +1,16 @@
+# Sprint 1 - UML Diagrams - Team 01 - REFMES
+##  REFMES Use Case Diagram
+## Sequence Diagrams
+### Ahmet Bilal Yıldız
+* **User Story #15:** As a registered user, I want to see all clubs on a single page so that I can easily visit the single pages of clubs.
+* **User Story #16:** As a registered user, I want to see general informations about a football club in a single page so that I can get knowledge about  the current conditions about club and compare my favorite club with other clubs.
+### Enis Mert Kuzu
+* **User Story #19:** As a registered user, I want to see all the referees on one page so that I can access the information of the referee I want.
+* **User Story #20:** As a registered user, I can see all the information about a single referee on a single page, so the I can access the desired information about the particular referee.
+### Hüseyin Alper Karadeniz
+* **User Story #12**: As a registered user, I want to post my comments about the referee after the match, so that I will show my opinions about the referee's performance on the match.**
+* **User Story #13:** As a registered user, I want to give a rating to the referee after the match, so that I will contribute to the evaluation of the referee.
+* **User Story #14:** As a registered user, I want to give a pre-rating to the referee before the match week, so that I will contribute to the referee assignment process.
+### Mehmet Eren Karabulut
+* **User Story #17:** As an admin, I want to enter the admin control panel so that I can arrange the necessary changes regarding to referees.
+* **User Story #18:** As an admin, I want to add referee to the system so that the referee list will be complete when the new referee joins TFF.
