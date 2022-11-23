@@ -1,5 +1,8 @@
 # Sprint 1 - UML Diagrams - Team 01 - REFMES
 ##  REFMES Use Case Diagram
+
+![Use Case Diagram](https://user-images.githubusercontent.com/22941466/203496139-c1e28aa9-a1d4-4294-a96c-7dd89131425d.jpg)
+
 ## Sequence Diagrams
 ### Ahmet Bilal Yıldız
 * **User Story #15:** As a registered user, I want to see all clubs on a single page so that I can easily access the informations related to a specific club.
