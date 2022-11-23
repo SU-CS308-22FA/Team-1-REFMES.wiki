@@ -26,7 +26,7 @@
 
 * **User Story #14:** As a registered user, I want to give a pre-rating to the referee before the match week, so that I will contribute to the referee assignment process.
 
-![UC14 UML Sequence Diagram](https://user-images.githubusercontent.com/22941466/203540360-21cde77d-687d-46d3-a067-d69d0a5659b6.svg)
+![UC14 UML Sequence Diagram](https://user-images.githubusercontent.com/22941466/203541313-0553c550-c819-4b7c-8ca3-b80c6b39c3b1.svg)
 
 ### Mehmet Eren Karabulut
 * **User Story #17:** As an admin, I want to enter the admin control panel so that I can arrange the necessary changes regarding to referees.
