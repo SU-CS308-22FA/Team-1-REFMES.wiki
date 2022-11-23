@@ -6,7 +6,9 @@
 * **User Story #16:** As a registered user, I want to see general informations about a football club in a single page so that I can get knowledge about  the current conditions about club and compare my favorite club with other clubs.
 ### Enis Mert Kuzu
 * **User Story #19:** As a registered user, I want to see all the referees on one page so that I can access the information of the referee I want.
+![referees_uml](https://user-images.githubusercontent.com/61918785/203454908-ff5bd6f6-0256-4c8f-97b1-6647990a3365.png)
 * **User Story #20:** As a registered user, I can see all the information about a single referee on a single page, so the I can access the desired information about the particular referee.
+![SingleRefPage_uml](https://user-images.githubusercontent.com/61918785/203454982-35419f6a-509d-4f30-9613-b0c29a9c6002.png)
 ### Hüseyin Alper Karadeniz
 * **User Story #12**: As a registered user, I want to post my comments about the referee after the match, so that I will show my opinions about the referee's performance on the match.**
 * **User Story #13:** As a registered user, I want to give a rating to the referee after the match, so that I will contribute to the evaluation of the referee.
