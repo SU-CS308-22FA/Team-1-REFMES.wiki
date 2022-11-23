@@ -22,11 +22,11 @@
 * **User Story #12**: As a registered user, I want to post my comments about the referee after the match, so that I will show my opinions about the referee's performance on the match.
 * **User Story #13:** As a registered user, I want to give a rating to the referee after the match, so that I will contribute to the evaluation of the referee.
 
-![userStory13](https://user-images.githubusercontent.com/22941466/203539162-78fc9997-d5c9-4998-9343-8b4cdeceb705.svg)
+![UC13 UML Sequence Diagram](https://user-images.githubusercontent.com/22941466/203540378-b615d1c2-2f9d-42e8-9d35-38ea56d07815.svg)
 
 * **User Story #14:** As a registered user, I want to give a pre-rating to the referee before the match week, so that I will contribute to the referee assignment process.
 
-![userStory14](https://user-images.githubusercontent.com/22941466/203536561-e015accd-31ac-4021-8f8e-c5a0f5417148.svg)
+![UC14 UML Sequence Diagram](https://user-images.githubusercontent.com/22941466/203540360-21cde77d-687d-46d3-a067-d69d0a5659b6.svg)
 
 ### Mehmet Eren Karabulut
 * **User Story #17:** As an admin, I want to enter the admin control panel so that I can arrange the necessary changes regarding to referees.
