@@ -13,7 +13,7 @@
 
 ### Enis Mert Kuzu
 * **User Story #19:** As a registered user, I want to see all the referees on one page so that I can access the information of the referee I want.
-![ref_uml](https://user-images.githubusercontent.com/61918785/203500098-914c2cfb-5483-4413-8752-c5b150a9b5b4.svg)
+![allreferees_uml](https://user-images.githubusercontent.com/61918785/203504814-81e647bb-3644-4221-85e1-2e138bbd1d44.svg)
 
 * **User Story #20:** As a registered user, I can see all the information about a single referee on a single page, so the I can access the desired information about the particular referee.
 ![singleref_uml](https://user-images.githubusercontent.com/61918785/203500117-3a1100a3-1850-47e8-aad6-45d78edb4c93.svg)
