@@ -19,9 +19,12 @@
 ![singleref_uml](https://user-images.githubusercontent.com/61918785/203500117-3a1100a3-1850-47e8-aad6-45d78edb4c93.svg)
 
 ### Hüseyin Alper Karadeniz
-* **User Story #12**: As a registered user, I want to post my comments about the referee after the match, so that I will show my opinions about the referee's performance on the match.**
+* **User Story #12**: As a registered user, I want to post my comments about the referee after the match, so that I will show my opinions about the referee's performance on the match.
 * **User Story #13:** As a registered user, I want to give a rating to the referee after the match, so that I will contribute to the evaluation of the referee.
 * **User Story #14:** As a registered user, I want to give a pre-rating to the referee before the match week, so that I will contribute to the referee assignment process.
+
+![userStory14](https://user-images.githubusercontent.com/22941466/203536561-e015accd-31ac-4021-8f8e-c5a0f5417148.svg)
+
 ### Mehmet Eren Karabulut
 * **User Story #17:** As an admin, I want to enter the admin control panel so that I can arrange the necessary changes regarding to referees.
 ![admin login](https://user-images.githubusercontent.com/94561365/203498442-6a2251a8-0de8-4f22-8073-e0abafdc0afb.png)
