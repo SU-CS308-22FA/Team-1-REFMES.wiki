@@ -20,6 +20,9 @@
 
 ### Hüseyin Alper Karadeniz
 * **User Story #12**: As a registered user, I want to post my comments about the referee after the match, so that I will show my opinions about the referee's performance on the match.
+
+![UC12 UML Sequence Diagram](https://user-images.githubusercontent.com/22941466/203549096-d3932c79-272e-41c2-bee7-973dcc6a22c4.svg)
+
 * **User Story #13:** As a registered user, I want to give a rating to the referee after the match, so that I will contribute to the evaluation of the referee.
 
 ![UC13 UML Sequence Diagram](https://user-images.githubusercontent.com/22941466/203540378-b615d1c2-2f9d-42e8-9d35-38ea56d07815.svg)
