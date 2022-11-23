@@ -22,4 +22,6 @@
 * **User Story #14:** As a registered user, I want to give a pre-rating to the referee before the match week, so that I will contribute to the referee assignment process.
 ### Mehmet Eren Karabulut
 * **User Story #17:** As an admin, I want to enter the admin control panel so that I can arrange the necessary changes regarding to referees.
+![admin login](https://user-images.githubusercontent.com/94561365/203498442-6a2251a8-0de8-4f22-8073-e0abafdc0afb.png)
 * **User Story #18:** As an admin, I want to add referee to the system so that the referee list will be complete when the new referee joins TFF.
+![addReferee](https://user-images.githubusercontent.com/94561365/203498500-d2db3755-19b7-49f3-91b5-d4b15a07b49e.png)
