@@ -2,8 +2,11 @@
 ##  REFMES Use Case Diagram
 ## Sequence Diagrams
 ### Ahmet Bilal Yıldız
-* **User Story #15:** As a registered user, I want to see all clubs on a single page so that I can easily visit the single pages of clubs.
+* **User Story #15:** As a registered user, I want to see all clubs on a single page so that I can easily access the informations related to a specific club.
+![UC15 sequence diagram](https://user-images.githubusercontent.com/71377609/203486409-92e01a4a-09c2-4944-afd4-2ee03bcaa466.svg)
 * **User Story #16:** As a registered user, I want to see general informations about a football club in a single page so that I can get knowledge about  the current conditions about club and compare my favorite club with other clubs.
+![UC16 sequence diagram](https://user-images.githubusercontent.com/71377609/203486499-28ca7506-e42f-43d1-be49-fe7ace75668f.svg)
+
 ### Enis Mert Kuzu
 * **User Story #19:** As a registered user, I want to see all the referees on one page so that I can access the information of the referee I want.
 ![referees_uml](https://user-images.githubusercontent.com/61918785/203454908-ff5bd6f6-0256-4c8f-97b1-6647990a3365.png)
