@@ -21,6 +21,9 @@
 ### Hüseyin Alper Karadeniz
 * **User Story #12**: As a registered user, I want to post my comments about the referee after the match, so that I will show my opinions about the referee's performance on the match.
 * **User Story #13:** As a registered user, I want to give a rating to the referee after the match, so that I will contribute to the evaluation of the referee.
+
+![userStory13](https://user-images.githubusercontent.com/22941466/203539162-78fc9997-d5c9-4998-9343-8b4cdeceb705.svg)
+
 * **User Story #14:** As a registered user, I want to give a pre-rating to the referee before the match week, so that I will contribute to the referee assignment process.
 
 ![userStory14](https://user-images.githubusercontent.com/22941466/203536561-e015accd-31ac-4021-8f8e-c5a0f5417148.svg)
