@@ -5,7 +5,8 @@
 * **User Story #15:** As a registered user, I want to see all clubs on a single page so that I can easily access the informations related to a specific club.
 ![UC15 sequence diagram](https://user-images.githubusercontent.com/71377609/203486409-92e01a4a-09c2-4944-afd4-2ee03bcaa466.svg)
 * **User Story #16:** As a registered user, I want to see general informations about a football club in a single page so that I can get knowledge about  the current conditions about club and compare my favorite club with other clubs.
-![UC16 sequence diagram](https://user-images.githubusercontent.com/71377609/203486499-28ca7506-e42f-43d1-be49-fe7ace75668f.svg)
+![UC16 sequence diagram](https://user-images.githubusercontent.com/71377609/203489565-bb36aa37-816a-4fbd-b1b1-b154ccd00824.svg)
+
 
 ### Enis Mert Kuzu
 * **User Story #19:** As a registered user, I want to see all the referees on one page so that I can access the information of the referee I want.
